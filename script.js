@@ -16,7 +16,7 @@ const products = [
   {
      name: "Fone Ouvido Bluetooth Kaidi Branco",
      category: "Eletrônicos",
-     price: 44.98,
+     price: 41.98,
      redirectFee: 0.42,
      images: ["./fonekd1.jpg", "./fonekd2.jpg"],
      link: "https://meli.la/2t9MRo6",
