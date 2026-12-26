@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Encontre ofertas selecionadas no Mercado Livre">
+  <title>Ofertas Express</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="container nav">
+      <a class="brand" href="#" aria-label="Ofertas Express">
+        <span class="brand-mark">OE</span>
+        <span>Ofertas <strong>Express</strong></span>
+      </a>
+      <nav class="nav-links" aria-label="Navegação principal">
+        <a href="#ofertas">Ofertas</a>
+        <a href="#categorias">Categorias</a>
+      </nav>
+      <form class="search" id="search-form" role="search">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><path d="m21 21-4.35-4.35m1.35-5.15a6.5 6.5 0 1 1-13 0 6.5 6.5 0 0 1 13 0Z"/></svg>
+        <input id="search-input" type="search" placeholder="Buscar nesta loja" aria-label="Buscar produto">
+        <button type="submit">Buscar</button>
+      </form>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <span class="eyebrow">OFERTAS SELECIONADAS</span>
+          <h1>Encontre o produto certo pelo melhor preço.</h1>
+          <p>Uma seleção prática para você comparar e comprar com segurança no Mercado Livre.</p>
+          <a class="hero-button" href="#ofertas">Ver ofertas
+            <svg aria-hidden="true" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></svg>
+          </a>
+        </div>
+        <div class="hero-visual" aria-hidden="true">
+          <div class="orbit orbit-one"></div>
+          <div class="orbit orbit-two"></div>
+          <div class="bag">
+            <div class="bag-handle"></div>
+            <span>%</span>
+          </div>
+          <div class="floating-card card-a"><span>⚡</span><b>Oferta<br>imperdível</b></div>
+          <div class="floating-card card-b"><span>✓</span><b>Compra<br>segura</b></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="categories container" id="categorias">
+      <button class="category" data-category="Smartphones">
+        <span class="category-icon">▯</span><b>Smartphones</b>
+      </button>
+      <button class="category" data-category="Eletrônicos">
+        <span class="category-icon">⌂</span><b>Eletrônicos</b>
+      </button>
+      <button class="category" data-category="Casa">
+        <span class="category-icon">⌕</span><b>Casa</b>
+      </button>
+      <button class="category" data-category="Eletrodomésticos">
+        <span class="category-icon">♨</span><b>Eletrodomésticos</b>
+      </button>
+      <button class="category" data-category="Moda">
+        <span class="category-icon">◇</span><b>Moda</b>
+      </button>
+      <button class="category" data-category="Esportes">
+        <span class="category-icon">◉</span><b>Esportes</b>
+      </button>
+    </section>
+
+    <section class="offers container" id="ofertas">
+      <div class="section-heading">
+        <div>
+          <span class="section-kicker">DESTAQUES</span>
+          <h2>Ofertas da semana</h2>
+        </div>
+        <button class="text-button" id="view-all">Ver todas
+          <svg aria-hidden="true" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></svg>
+        </button>
+      </div>
+      <p class="payment-notice" id="payment-notice">
+        A taxa de redirecionamento aparece no botão de cada produto.
+      </p>
+      <div class="product-grid" id="product-grid"></div>
+    </section>
+
+  </main>
+
+  <dialog class="payment-dialog" id="payment-dialog" aria-labelledby="payment-title">
+    <button class="dialog-close" id="close-payment" type="button" aria-label="Fechar">×</button>
+    <span class="section-kicker">PAGAMENTO PIX</span>
+    <h2 id="payment-title">Pague para solicitar o link</h2>
+    <p class="payment-product" id="payment-product"></p>
+    <p class="payment-amount">Valor do PIX: <strong id="payment-amount">R$ 0,51</strong></p>
+    <p class="payment-instructions">Escaneie o QR ou use o PIX copia e cola no aplicativo do seu banco. Depois, toque em “Já paguei” para abrir o link.</p>
+    <div class="pix-qr">
+      <div class="pix-qr-image" id="pix-qr-image"></div>
+      <span>Escaneie com o aplicativo do seu banco</span>
+    </div>
+    <label class="pix-label" for="pix-code">PIX copia e cola</label>
+    <textarea id="pix-code" rows="4" readonly></textarea>
+    <button class="buy-button copy-pix" id="copy-pix" type="button">Copiar código PIX</button>
+    <button class="buy-button confirm-payment" id="confirm-payment" type="button">Já paguei — continuar</button>
+    <p class="payment-status" id="payment-status" role="status" aria-live="polite"></p>
+    <p class="manual-note">Ao tocar em “Já paguei”, você confirma que realizou o PIX.</p>
+  </dialog>
+
+  <footer>
+    <div class="container footer-inner">
+      <a class="brand brand-footer" href="#"><span class="brand-mark">OE</span><span>Ofertas <strong>Express</strong></span></a>
+      <p>Links de afiliado. A loja pode receber comissão por compras realizadas.</p>
+    </div>
+  </footer>
+
+  <script src="qrcode.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
