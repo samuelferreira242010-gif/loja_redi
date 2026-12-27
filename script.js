@@ -30,6 +30,42 @@ const products = [
     images: ["./clash1.jpg", "./clash2.jpg"],
     link: "https://meli.la/2gxpcDT",
     description:  "O perfume possui 100 mL e não é recarregável. Pertence à família olfativa Fougère Aquoso, ideal para homens modernos, com notas de carambola, pimenta e vetiver. Oferece um frescor potente, com duração aproximada de 8 horas. Seu frasco de vidro transparente apresenta um design icônico com detalhes em relevo. Além disso, é cruelty free e vegano, sem testes em animais. Lançado em 2025, foi criado pelo master perfumista Dominique Ropion."
+   },
+   {
+    name: "Smartphone Moto G06 128GB 4GB RAM + 8GB RAM Boost, Câmera 50mp,Bateria 5200mah - Azul",
+    category: "Smartphones",
+    price: 899.90,
+    redirectFee: 0.50,
+    images: ["./motog06.jpg", "./motog06_2.jpg"],
+    link: "https://meli.la/134VxLR",
+    description: "Dispositivo desbloqueado para você escolher a companhia telefônica de sua preferência. Possui tela IPS de 6,9 polegadas, câmera frontal de 8 MP e processador MediaTek G81 Extreme Octa-Core de 2 GHz, acompanhado de 4 GB de RAM. Conta com bateria de 5.200 mAh, armazenamento interno de 128 GB e resistência à água. Além disso, oferece reconhecimento facial e sensor de impressão digital para maior segurança e praticidade."
+   },
+   {
+    name: "iPhone 16e (128 GB) - Preto - Distribuidor Autorizado",
+    category: "Smartphones",
+    price: 3229.14,
+    redirectFee: 0.46,
+    images: ["./ip16e1.jpg", "./ip16e2.jpg"],
+    link: "https://meli.la/1wVj46J",
+    description: "Dispositivo desbloqueado para você escolher a companhia telefônica de sua preferência. Possui 8 GB de memória RAM, 128 GB de armazenamento interno e tela de 6,1 polegadas. Além disso, é compatível com eSIM, permitindo a ativação de um chip virtual diretamente pela sua operadora."
+   },
+   {
+    name: "Relógio Orient Masculino Dourado A Prova D'água 100 Metros Cor do bisel Azul Cor do fundo Azul",
+    category: "Moda",
+    price: 821.63,
+    redirectFee: 0.37,
+    images: ["./rlgo1.jpg", "./rlgo2.jpg", "./rlgo3.jpg"],
+    link: "https://meli.la/2UZkFUF",
+    description: "Relógio com correia em aço inoxidável dourado e fecho dobrável, proporcionando elegância e praticidade. Possui bisel azul e mecanismo de quartz, garantindo precisão e pontualidade. É resistente à água até 100 metros, conta com cronógrafo para controle preciso do tempo e calendário com indicação do dia do mês. Seu vidro de cristal mineral oferece resistência a riscos, enquanto os ponteiros fosforescentes facilitam a leitura em ambientes com pouca iluminação."
+   },
+   {
+    name: "Vestido Tricot Midi Fio Mousse Com Fenda Manga Longa Inverno 2025",
+    category: "Moda",
+    price: 127.08,
+    redirectFee: 0.42,
+    images: ["./vstd1.jpg", "./vstd2.jpg"],
+    link: "https://meli.la/1YrH7b5",
+    description: "Vestido Midi Mousse confeccionado em tecido tricot, disponível nas cores marrom, preto, vermelho, creme, cinza e rosé. Possui tamanho único, vestindo do 38 ao 44. O cinto não acompanha o produto. Recomenda-se lavagem à mão com sabão neutro e secagem à sombra para maior durabilidade da peça."
    }
 ];
 
